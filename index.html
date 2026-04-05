@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moni Mobile Palace</title>
+<link rel="icon" href="https://img.icons8.com/ios-filled/50/1e90ff/smartphone.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+<style>
+:root{
+  --primary:#1e90ff;
+  --muted:#6b7280;
+  --white:#ffffff;
+  --light:#fefefe;
+  --shadow:rgba(0,0,0,0.05);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Poppins',sans-serif}
+html{scroll-behavior:smooth}
+body{background:var(--light);color:#1f2937;line-height:1.6}
+
+header{position:sticky;top:0;background:var(--white);box-shadow:0 2px 10px var(--shadow);padding:14px 20px;z-index:120}
+.nav-wrap{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+.brand{display:flex;align-items:center;gap:12px}
+.brand h1{color:var(--primary)}
+nav a{margin-left:16px;text-decoration:none;color:#1f2937;font-weight:600;padding:6px 12px;border-radius:10px;transition:0.3s}
+nav a:hover{background:var(--shadow)}
+nav a.active{background:var(--primary);color:white}
+
+.section{max-width:1200px;margin:40px auto;padding:0 20px;text-align:center}
+.section h2{margin-bottom:24px;color:var(--primary)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:var(--white);padding:24px;border-radius:var(--radius);box-shadow:0 8px 20px var(--shadow);transition:0.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,0.08)}
+
+.btn{background:var(--primary);color:white;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:600;transition:0.3s}
+.btn.ghost{background:transparent;color:var(--primary);border:1px solid var(--primary)}
+
+.hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:40px}
+.hero-left{flex:1;min-width:280px;margin-bottom:20px}
+.hero-left h1{font-size:2.2rem;margin-bottom:12px}
+.hero-left p{color:var(--muted);margin-bottom:18px}
+.hero-right{flex:1;min-width:280px;display:flex;flex-direction:column;gap:12px;align-items:center}
+
+.quick-card{background:var(--white);padding:14px;border-radius:12px;box-shadow:0 6px 20px var(--shadow);text-align:left;font-size:0.95rem}
+
+.card img{width:80px;height:80px;margin-bottom:12px;box-shadow:0 8px 20px var(--shadow);border-radius:12px;transition:0.3s}
+.card img:hover{transform:rotateY(15deg) rotateX(10deg) scale(1.05);box-shadow:0 12px 30px rgba(0,0,0,0.2)}
+
+footer{margin-top:40px;padding:30px 20px;background:#f7f7f7;color:var(--muted)}
+footer .inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+footer a{color:var(--primary)}
+
+@media(max-width:920px){.hero{flex-direction:column}.hero-right{order:-1}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="nav-wrap">
+  <div class="brand">
+    <img src="https://img.icons8.com/ios-filled/50/1e90ff/smartphone.png" width="40" alt="logo">
+    <h1>Moni Mobile Palace</h1>
+  </div>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+    <a href="order.html" class="btn" style="margin-left:12px;">Order Now</a>
+  </nav>
+</div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-left">
+    <h1>Welcome to Moni Mobile Palace</h1>
+    <p>Your trusted mobile & computer service hub in Madaripur Bazar, Tanore, Rajshahi.</p>
+    <a href="#contact" class="btn">Contact Us</a>
+  </div>
+  <div class="hero-right">
+    <lottie-player src="https://assets1.lottiefiles.com/packages/lf20_x62chJ.json"  background="transparent"  speed="1"  style="width:180px;height:180px;"  loop  autoplay></lottie-player>
+    <div class="quick-card"><strong>Open Hours:</strong> 10:00 AM – 8:00 PM •</div>
+    <div class="quick-card"><strong>Email:</strong> 46moni96@gmail.com</div>
+    <div class="quick-card"><strong>Address:</strong> Prince Plaza, Madaripur Bazar, Tanore, Rajshahi</div>
+  </div>
+</section>
+
+<section id="services" class="section">
+<h2>Our Services</h2>
+<div class="grid">
+  <div class="card"><img src="https://img.icons8.com/ios-filled/100/000000/smartphone.png" alt=""><h3>Mobile Servicing</h3><p>Repair, and upgrade all types of mobile phones quickly.</p></div>
+  <div class="card"><img src="https://img.icons8.com/ios-filled/100/000000/laptop.png" alt=""><h3>Computer & Laptop Servicing</h3><p>Hardware & software troubleshooting for PCs and laptops.</p></div>
+  <div class="card"><img src="https://img.icons8.com/ios-filled/100/000000/wrench.png" alt=""><h3>Accessories & Sales</h3><p>Mobile accessories, software tools, and other tech products.</p></div>
+</div>
+</section>
+
+<section id="products" class="section">
+<h2>Featured Products</h2>
+<div class="grid">
+  <div class="card"><img src="https://img.icons8.com/ios-filled/100/000000/iphone.png" alt=""><h3>iPhone 14</h3><p>Latest iPhone models at competitive prices.</p></div>
+  <div class="card"><img src="https://img.icons8.com/ios-filled/100/000000/android-os.png" alt=""><h3>Android Phones</h3><p>Wide range of Android phones from top brands.</p></div>
+  <div class="card"><img src="https://img.icons8.com/ios-filled/100/000000/headphones.png" alt=""><h3>Accessories</h3><p>Chargers, earphones, cases, and more.</p></div>
+</div>
+</section>
+
+<section id="contact" class="section">
+<h2>Contact Us</h2>
+<div class="card">
+<p><strong>Address:</strong> Prince Plaza, Madaripur Bazar, Tanore, Rajshahi , Bangladesh.</p>
+<p><strong>Phone:</strong> +8801763071247</p>
+<p><strong>Email:</strong> 46moni96@gmail.com</p>
+<iframe 
+  src="https://www.google.com/maps?q=24.6809544,88.6010215&hl=es;z=14&output=embed" 
+  width="1000" height="200" style="border:0;" allowfullscreen="" loading="lazy">
+</iframe>
+</div>
+</section>
+</main>
+     
+<footer>
+<div class="inner">
+  <div>&copy; 2025 Moni Mobile Palace & Servicing Center</div>
+  <div><a href="https://facebook.com" target="_blank">Facebook</a> | <a href="mailto:46moni96@gmail.com">Email</a></div>
+</div>
+</footer>
+
+</body>
+</html>
